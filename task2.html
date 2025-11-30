@@ -1,0 +1,15 @@
+<button onclick="add()">Add</button>
+<div id="result"></div>
+<script>
+    var btn = document.getElementById("result")
+
+    function add(){
+        //here createElement is used for creating a tag element inside any tag.
+        var show = document.createElement("h1")
+        show.textContent = "Storm Tyson"
+
+        //append() is used for adding or displaying the content repeatedly one after another after an event occurs.
+        btn.append(show)
+        
+    }
+</script>

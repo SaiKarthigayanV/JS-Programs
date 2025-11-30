@@ -1,0 +1,35 @@
+<center>
+<h1>Guess The Number</h1>
+
+<input id="num">
+<button onclick="answer()">Guess</button>
+<p id="gus">Your Guess is Right/Wrong</p>
+<p id="sc">The Score is:10</p>
+
+<script>
+    var box = document.getElementById("num")
+    var scorecard = document.getElementById("sc")
+    var guess = document.getElementById("gus")
+
+    var score = 10
+
+        var actnum = Math.random()
+        var actnum2 = Math.floor(actnum*10)+1
+
+    function answer(){
+        var boxvalue = Number(box.value)
+        console.log(actnum)
+        console.log(actnum2)
+        if(boxvalue==actnum2){
+            guess.textContent = "Your Guess is Right"
+            alert("You Guessed The Number Correctly....Congrats.")
+        }
+        else{
+            guess.textContent = "You Guessed Wrongly..."
+            score = score-1
+            scorecard.textContent = "Your Score Now is:" + score
+        }
+    }
+
+</script>
+</center>

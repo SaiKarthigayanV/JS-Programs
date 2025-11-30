@@ -1,0 +1,11 @@
+<input id="inputbox" onkeyup="data()">
+<h1 id="result"></h1>
+
+<script>
+    var inp = document.getElementById("inputbox")
+    var res = document.getElementById("result")
+
+    function data(){
+        res.textContent = inp.value
+    }
+</script>

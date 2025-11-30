@@ -1,0 +1,32 @@
+<h1>Guess The Number</h1>
+<input id="guessing" placeholder="Guess The Number">
+<button onclick="check()">Check</button>
+<p id="result">You Are Wrong/Right</p>
+<p id="score">Score:10</p>
+
+<script>
+    //selecting the variables that are going to be manipulated inside the website
+    var guessednumber = document.getElementById("guessing")
+    var Result = document.getElementById("result")
+    var points = document.getElementById("score")
+
+    //creating the score variable for defining a value for reducing when it is needed to be minus
+    var Score = 10 
+
+    //creating a variable for generating random numbers
+    var randomnumber = Math.floor(Math.random()*10)+1
+
+    function check(){
+        //variable for storing the value of the guessednumber for using if statement
+        var enterednum = guessednumber.value
+        if(enterednum == randomnumber){
+            result.textContent = "You Are Rught..."
+            alert("You Answered right....")
+        }
+        else{
+            Score = Score-1
+            score.textContent = "You Are Score Now is:" + Score
+            result.textContent = "You Are Wrong..."
+        }
+    }
+</script>

@@ -1,0 +1,31 @@
+<h1 id="name">Name</h1>
+<button id="sai" onclick="change(event)">Sai Karthick</button>
+<button id="storm" onclick="change(event)">Storm Tyson</button>
+<button id="team" onclick="change(EventTarget)">Team Strike</button>
+
+<script>
+    var nam = document.getElementById("name")
+    // var sa = document.getElementById("sai")
+    // var stm = document.getElementById("storm")
+    // var tm = document.getElementById("team")
+
+    // function change(){
+    //     nam.textContent = "Sai Karthick"
+    // }
+
+    // function change2(){
+    //     nam.textContent = "Storm Tyson"
+    // }
+
+    // function change3(){
+    //     nam.textContent = "Team Strike"
+    // }
+
+    //ipdiyum panlaam but unga code efficient ahh irukanumnaa event nu oru object ahh use pannuga for code efficiency
+
+    function change(){
+        nam.textContent = event.target.textContent
+    }
+ 
+
+</script>

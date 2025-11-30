@@ -1,0 +1,31 @@
+<div id="box">
+
+</div>
+<button onclick="change()">Change The Color</button>
+
+<style>
+    div{
+        background-color: black;
+        width: 100px;
+        height: 100px;
+    }
+
+    .big{
+        width: 500px;
+        height: 500px;
+        transition: 2s;
+    }
+</style>
+
+<script>
+    var bx = document.getElementById("box")
+
+    function change(){
+
+        //manipulating css usimg scripting language
+        bx.style.backgroundColor = "cyan"
+
+        //manipulating classes using setAttribute in js
+        bx.setAttribute("class","big")
+    }
+</script>
