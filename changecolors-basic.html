@@ -1,0 +1,39 @@
+<div id="box"></div>
+<button onclick="change()">Change CLR</button>
+<button onclick="reset()">Reset CLR</button>
+
+<style>
+    div{
+        background-color: red;
+        height: 100px;
+        width: 100px;
+    }
+
+    .big{
+        height: 500px;
+        width: 500px;
+        transition: 2s;
+    }
+
+    .res{
+        height: 100px;
+        width: 100px;
+        transition: 2s;
+    }
+</style>
+
+<script>
+    var box = document.getElementById("box")
+
+    function change(){
+        box.style.backgroundColor="aquamarine"
+
+        box.setAttribute("class","big")
+    }
+
+    function reset(){
+        box.style.backgroundColor="red"
+
+        box.setAttribute("class","res")
+    }
+</script>
